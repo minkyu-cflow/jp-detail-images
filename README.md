@@ -1,0 +1,1 @@
+# jp-detail-images
